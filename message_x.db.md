@@ -36,6 +36,6 @@ CREATE TABLE "Msg_ec7acfb41448af5ec95fe36592ff3746" (
 
 主要关注以下字段：
 
-- `real_sender_id`
-- `message_content`
-- `WCDB_CT_message_content`
+- `real_sender_id`  发送人id, 这个在当前的message.db里面有个name2id的表，real_sender_id=这个表的id序号，根据这个id序号找到对应的wxid,找去contact.db找到对应的联系人
+- `message_content` 根据下面字段展示明文还是压缩后的blob
+- `WCDB_CT_message_content` 0=未压缩 4=压缩
